@@ -1,0 +1,21 @@
+{
+  "name": "أشكال الأبطال: تعلّم الأشكال الهندسية للأطفال",
+  "short_name": "أشكال الأبطال",
+  "description": "تطبيق تفاعلي شيق للأطفال لتعلم الأشكال الهندسية المستوية باللغة العربية الفصحى مع التشكيل والنطق الصوتي والألعاب بدون إنترنت",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFDF5",
+  "theme_color": "#FF6B6B",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/src/assets/images/app_icon_1787931557403.jpg",
+      "sizes": "192x192 512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "kids", "games"]
+}

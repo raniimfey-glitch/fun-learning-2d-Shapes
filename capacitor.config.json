@@ -1,0 +1,16 @@
+{
+  "appId": "com.ashkal.alabtal.kids",
+  "appName": "أشكال الأبطال للأطفال",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#FF6B6B",
+      "showSpinner": false
+    }
+  }
+}

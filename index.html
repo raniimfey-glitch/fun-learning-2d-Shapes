@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>أشكال الأبطال: تعلّم الأشكال الهندسية للأطفال</title>
+    <meta name="description" content="تطبيق تفاعلي شيق للأطفال لتعلم الأشكال الهندسية المستوية باللغة العربية الفصحى مع النطق الصوتي والتشكيل، ألعاب ذكية مبتكرة، ونظام مكافآت وأوسمة بدون إنترنت." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="أشكال الأبطال: تعلّم الأشكال الهندسية للأطفال" />
+    <meta property="og:description" content="تطبيق تفاعلي شيق للأطفال لتعلم الأشكال الهندسية المستوية باللغة العربية الفصحى المشكولة مع النطق والألعاب الممتعة." />
+    <meta property="og:image" content="/src/assets/images/og_cover_image_1787931572554.jpg" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="أشكال الأبطال: تعلّم الأشكال الهندسية للأطفال" />
+    <meta name="twitter:description" content="تطبيق تفاعلي للأطفال لتعلم الأشكال الهندسية المستوية مع ألعاب مشوقة وجوائز." />
+    <meta name="twitter:image" content="/src/assets/images/og_cover_image_1787931572554.jpg" />
+    
+    <!-- PWA & Mobile Web App -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#FF6B6B" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="أشكال الأبطال" />
+    <link rel="apple-touch-icon" href="/src/assets/images/app_icon_1787931557403.jpg" />
+    <link rel="icon" type="image/jpeg" href="/src/assets/images/app_icon_1787931557403.jpg" />
+
+    <!-- Google Fonts for Kids Arabic Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#FFFDF5] text-[#2D3748] selection:bg-[#FFE066] selection:text-[#1A202C] overflow-x-hidden font-tajawal antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
+
+
